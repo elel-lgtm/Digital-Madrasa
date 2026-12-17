@@ -82,7 +82,7 @@
   },
   "overrides": {
     "postcss": "^8.5.28",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "@expo/metro-config": {
       "postcss": "^8.5.28"
     }
